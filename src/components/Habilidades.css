@@ -1,0 +1,68 @@
+.habilidades {
+  background: var(--tierra);
+  color: var(--blanco);
+}
+
+.inventario {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  background: var(--tinta);
+  border: 4px solid var(--blanco);
+}
+
+.casilleros {
+  display: grid;
+  grid-template-columns: repeat(4, 104px);
+  align-content: start;
+  gap: 12px;
+  padding: 24px;
+}
+
+.casillero {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  place-items: center;
+  gap: 8px;
+  height: 104px;
+  padding: 14px 4px 8px;
+  background: #3a2f5c;
+  border: 4px solid #6d5fa0;
+  color: var(--blanco);
+  font: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.casillero:hover { border-color: var(--blanco); }
+.casillero[aria-pressed='true'] {
+  background: var(--tinta);
+  border-color: var(--oro);
+  color: var(--oro);
+}
+
+.detalle {
+  padding: 28px;
+  border-left: 4px solid var(--blanco);
+}
+.detalle h3 {
+  margin-bottom: 16px;
+  color: var(--oro);
+}
+
+@media (max-width: 860px) {
+  .inventario { grid-template-columns: 1fr; }
+  .casilleros { grid-template-columns: repeat(4, 1fr); }
+  .detalle { min-height: 190px; border-left: 0; border-top: 4px solid var(--blanco); }
+}
+
+@media (max-width: 560px) {
+  .casilleros { grid-template-columns: 1fr 1fr; gap: 8px; padding: 16px; }
+  /* El detalle va arriba: así se ve cambiar al tocar un casillero */
+  .detalle {
+    order: -1;
+    min-height: 264px;
+    padding: 20px;
+    border-top: 0;
+    border-bottom: 4px solid var(--blanco);
+  }
+}

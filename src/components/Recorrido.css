@@ -1,0 +1,28 @@
+.recorrido {
+  background: var(--tierra);
+  color: var(--blanco);
+}
+
+.recorrido-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+}
+.recorrido h2 { font-size: clamp(18px, 3vw, 24px); }
+
+.recorrido-lista {
+  display: grid;
+  gap: 32px;
+  padding: 0;
+  list-style: none;
+}
+.recorrido h3 { font-size: 14px; }
+
+.recorrido-fecha {
+  margin: 8px 0;
+  color: var(--oro);
+}
+
+@media (max-width: 760px) {
+  .recorrido-columnas { grid-template-columns: 1fr; }
+}

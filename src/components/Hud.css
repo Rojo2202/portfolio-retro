@@ -1,0 +1,41 @@
+.hud {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  height: var(--alto-hud);
+  padding: 0 var(--margen);
+  background: var(--tinta);
+  color: var(--blanco);
+  font-family: var(--fuente-titulo);
+  font-size: 12px;
+}
+
+.hud nav {
+  display: flex;
+  gap: 24px;
+}
+
+.hud a {
+  padding: 16px 0;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hud a:hover { color: var(--oro); }
+.hud .hud-nombre { color: var(--oro); }
+
+/* En pantallas chicas queda solo el menú, con la fuente más angosta */
+@media (max-width: 860px) {
+  .hud-nombre { display: none; }
+  .hud nav {
+    flex: 1;
+    justify-content: space-between;
+    gap: 8px;
+    font-family: var(--fuente-texto);
+    font-size: clamp(15px, 4.9vw, 24px);
+  }
+}

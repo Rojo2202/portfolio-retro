@@ -1,0 +1,13 @@
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding: 28px var(--margen);
+  background: var(--tinta);
+  color: var(--blanco);
+  font-size: 20px;
+}
+
+/* En la fuente del texto, el © se confunde con una arroba */
+.pie-simbolo { font-family: Verdana, sans-serif; font-size: 17px; }
