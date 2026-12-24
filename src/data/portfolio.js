@@ -7,7 +7,7 @@ export const perfil = {
   nombre: 'Agustín Calderón',
   rol: 'Estudiante de Ingeniería en Sistemas',
   // Lo primero que se lee, antes de tocar ningún bloque
-  saludo: '¡Hola! Busco mi primer trabajo en IT, como desarrollador o en soporte. Tocá los bloques para conocerme.',
+  saludo: '¡Hola! Busco mi primer trabajo en IT, en soporte o help desk. Tocá los bloques para conocerme.',
 }
 
 // Los bloques "?" de la portada. Podés agregar o sacar.
@@ -20,21 +20,21 @@ export const bloques = [
   {
     id: 'que',
     titulo: 'Qué hago',
-    texto: 'Trabajo con Linux, Windows, redes y Docker. Programo en C, C++ y JavaScript, y armo interfaces con React.',
+    texto: 'Soporte IT con GLPI, Docker, Linux, Windows y redes. Como complemento, programo en C, C++, JavaScript y React.',
   },
   {
     id: 'busco',
     titulo: 'Qué busco',
-    texto: 'Mi primer trabajo en IT, como desarrollador o en soporte. Tengo horario adaptable y me sirve presencial o remoto.',
+    texto: 'Soporte IT o Help Desk, con desarrollo como complemento. Horario adaptable, presencial o remoto.',
   },
 ]
 
 // El dibujo de cada una está en iconos.js, con el mismo id.
 export const habilidades = [
   { id: 'soporte', nombre: 'Mesa de ayuda', detalle: 'Gestión de tickets e inventario de equipos con GLPI. También reparo y mantengo computadoras de conocidos y familiares desde 2020.' },
+  { id: 'docker', nombre: 'Docker', detalle: 'Levanté GLPI y su base MariaDB con Docker Compose, en un entorno local.' },
   { id: 'so', nombre: 'Linux y Windows', detalle: 'Uso los dos sistemas y armo máquinas virtuales con VirtualBox.' },
   { id: 'redes', nombre: 'Redes', detalle: 'TCP/IP, direccionamiento IP y comunicación por sockets.' },
-  { id: 'docker', nombre: 'Docker', detalle: 'Levanté GLPI y su base MariaDB con Docker Compose, en un entorno local.' },
   { id: 'react', nombre: 'Front end', detalle: 'React, Bootstrap, SASS, HTML y CSS. Hice el curso de React en Coderhouse, y este portfolio está hecho con React.' },
   { id: 'js', nombre: 'JavaScript', detalle: 'Hice una app del clima que consulta una API externa, una lista de tareas con clases y un juego de adivinar colores.' },
   { id: 'c', nombre: 'C y C++', detalle: 'En la UTN trabajé en un simulador de sistema operativo en C, con hilos, sockets y manejo de memoria.' },

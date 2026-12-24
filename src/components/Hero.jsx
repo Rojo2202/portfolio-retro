@@ -12,12 +12,9 @@ const MS_POR_PASO = 240
 // Reparte los bloques en partes iguales a lo ancho de la escena
 const posicion = (indice) => ((indice + 0.5) / bloques.length) * 100
 
-// Si la persona ya eligió con el botón, se respeta. Si no, se usa lo que
-// diga su sistema (Windows y los celulares permiten pedir menos movimiento).
+// Los efectos arrancan prendidos, salvo que la persona los haya apagado con el botón
 function efectosIniciales() {
-  const guardado = localStorage.getItem('efectos')
-  if (guardado) return guardado === 'si'
-  return !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  return localStorage.getItem('efectos') !== 'no'
 }
 
 // La portada jugable

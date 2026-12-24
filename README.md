@@ -1,6 +1,6 @@
 # Portfolio de Agustín Calderón
 
-Mi portfolio personal, con estética de videojuego de 8 bits. En la portada hay un personaje que camina, salta y golpea bloques para contar quién soy.
+Soy estudiante de Ingeniería en Sistemas (UTN) y busco mi primer trabajo en IT, con foco en soporte y help desk. Este es mi portfolio, con estética de videojuego de 8 bits: un personaje camina, salta y golpea bloques para contar quién soy.
 
 **Sitio:** https://rojo2202.github.io/portfolio-retro/
 
@@ -14,7 +14,7 @@ React, JavaScript, CSS y Vite. Sin librerías de componentes ni de animación.
 
 - **Dibujos generados con código:** cada sprite es una lista de textos donde cada letra es un píxel. El componente `Sprite` los convierte en SVG.
 - **Animaciones con CSS:** React solo calcula el recorrido y la duración. La caminata, el salto y la moneda son animaciones de CSS encadenadas.
-- **Accesibilidad:** se puede usar con teclado, y las animaciones respetan la preferencia de movimiento reducido del sistema.
+- **Accesibilidad:** se puede usar con teclado, y un botón permite apagar los efectos de la portada.
 - **Contenido separado del código:** todos los textos y links están en `src/data/portfolio.js`.
 
 ## Cómo correrlo

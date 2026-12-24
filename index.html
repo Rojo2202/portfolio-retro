@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio de Agustín Calderón, estudiante de Ingeniería en Sistemas (UTN). Desarrollo con React y JavaScript, soporte IT, Docker y Linux." />
+    <meta name="description" content="Portfolio de Agustín Calderón, estudiante de Ingeniería en Sistemas (UTN). Soporte IT y Help Desk con GLPI, Docker, Linux y redes. Desarrollo como complemento." />
     <meta name="author" content="Agustín Calderón" />
     <meta name="theme-color" content="#1b1430" />
 
@@ -12,18 +12,47 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:url" content="https://rojo2202.github.io/portfolio-retro/" />
-    <meta property="og:title" content="Agustín Calderón | Estudiante de Ingeniería en Sistemas" />
-    <meta property="og:description" content="Proyectos, habilidades y contacto, en un portfolio con estética de videojuego de 8 bits." />
+    <meta property="og:title" content="Agustín Calderón | Soporte IT y Help Desk" />
+    <meta property="og:description" content="Estudiante de Ingeniería en Sistemas (UTN). Busco mi primer trabajo en soporte IT: GLPI, Docker, Linux y redes, con desarrollo como complemento." />
     <meta property="og:image" content="https://rojo2202.github.io/portfolio-retro/vista-previa.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <title>Agustín Calderón | Estudiante de Ingeniería en Sistemas</title>
+    <title>Agustín Calderón | Soporte IT y Help Desk</title>
   </head>
   <body>
     <div id="root"></div>
-    <noscript>Este portfolio necesita JavaScript. También podés verme en linkedin.com/in/agustin-calderon-dev</noscript>
+    <!-- Versión estática, para quien entra sin JavaScript -->
+    <noscript>
+      <main class="sin-js">
+        <h1>Agustín Calderón</h1>
+        <p>Estudiante de Ingeniería en Sistemas (UTN)</p>
+        <p>Busco mi primer trabajo en IT, con foco en soporte y help desk.</p>
+
+        <h2>Proyectos</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/Rojo2202/mesa-de-ayuda-glpi">Mesa de ayuda IT con GLPI y Docker</a>:
+            tickets resueltos y documentados, base de conocimiento y un script de diagnóstico.
+          </li>
+          <li>
+            <a href="https://github.com/Rojo2202/operating-systems-project">Simulador de sistema operativo</a>:
+            trabajo práctico de Sistemas Operativos (UTN) en C, con procesos que se comunican por sockets.
+          </li>
+          <li>
+            <a href="https://github.com/Rojo2202/portfolio-retro">Este portfolio</a>:
+            hecho con React y Vite. Con JavaScript activado se ve la versión interactiva.
+          </li>
+        </ul>
+
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="https://github.com/Rojo2202">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/agustin-calderon-dev/">LinkedIn</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
